@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Dolapta Ne Var?",
+    "slug": "dolapta-ne-var",
+    "scheme": "dolaptanevar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {}
+  }
+}
