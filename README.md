@@ -131,11 +131,7 @@ Bu projede yapay zekâ aracı olarak Claude'u (Anthropic) kullandım.
 
 **Kodlama:** Kodun büyük kısmını Claude yazdı: proje yapısı, ekranlar, Zustand store'ları, eşleştirme algoritması ve hazır tarif verileri. Ben projeyi kendi bilgisayarımda kurup çalıştırdım, her ekranı hem webde hem telefonda (Expo Go) tek tek denedim ve gördüğüm eksikleri söyleyerek değiştirttim.
 
-**Hataların giderilmesi:** Test ederken karşılaştığım sorunları ekran görüntüsü ve konsol hatalarıyla Claude'a gösterip birlikte çözdük. Örneğin:
-- Webde sayfa bomboş açılıyordu. Konsolda `import.meta` hatası vardı. Sebebi Zustand'ın web sürümüydü, `metro.config.js` ile çözüldü.
-- Ayarlar'daki "Tüm verileri sil" ve "Örnek dolap yükle" butonları webde çalışmıyordu. `Alert.alert` webde hiçbir şey göstermediği için `src/utils/uyari.js` yazıldı.
-- Alt menüdeki yazılar kesiliyordu, webde uygulama da çok dar görünüyordu. Bunlar düzeltildi ve ekran genişliğine göre sütun sayısı ayarlandı.
-- Expo Go'nun istediği sürüm farklı olduğu için projeyi SDK 58'e yükselttim.
+Hataların giderilmesi: Test ederken karşılaştığım sorunları (webde boş sayfa açılması, onay pencerelerinin webde çıkmaması, alt menü yazılarının kesilmesi gibi) ekran görüntüsü ve konsol hatalarıyla Claude'a gösterip birlikte çözdük. Expo Go'nun istediği sürüm farklı olduğu için projeyi SDK 58'e yükselttim.
 
 **Tasarım:** Arayüzün genel havasını (krem zemin, turuncu vurgular, kart ızgarası) ben seçtim, uygulanmasını Claude yaptı.
 
